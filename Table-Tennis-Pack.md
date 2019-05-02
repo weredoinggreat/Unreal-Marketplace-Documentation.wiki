@@ -15,9 +15,9 @@ Ropes can also be created by simply attaching a Rope Component to any Actor.
 ## Meshes
 Within the project are two distinct separate sections. One being for the table tennis meshes and the other being for the demo scene:
 
-![](https://github.com/weredoinggreat/rope-component-documentation/raw/master/rope-properties.PNG)
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_02.png)
 
-Typically, the number of sides on the rope can be kept low, while the segment count can be tweaked to smooth the rope out and make it curve more along the spline.
+For the sample scene it is originally derived from the Realistic Rendering sample file and expanded upon. All pivots line up to one exact origin and snap to build the room. They are not a modular wall building kit and should not be purchased with this intention!
 
 # LUTs
 Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack or any other project you may have. They are broken up into the following categories:
