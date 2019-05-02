@@ -32,7 +32,7 @@ Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack o
 * Looks
 * Tints
 
-![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_05.png)
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_04.png)
 
 Keep in mind that the constraints are fully locked by default, you'll need to change the Twist (horizontal sway) and Cone Swing 2 (vertical sway) in order to make the rope swing around. The Swing 1 Motion controls roll, and is typically not used for ropes.
 
