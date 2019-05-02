@@ -1,7 +1,7 @@
 # Table Tennis Pack
 After installing and adding the asset pack to your project you can now see a root folder named "StudioLab_TableTennis" which will contain all of the scene. Additionally you will find a "Splash" folder that contains the loading screen:
 
-![](https://github.com/weredoinggreat/rope-component-documentation/raw/master/rope_actor.PNG)
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_01.png)
 
 The pack contains two maps: a Demo Scene laid out with lighting and baking along with an Overview Map that has all individual meshes laid out on a flat plane.
 
