@@ -25,8 +25,20 @@ Once the rope component is selected in the actor tree, we can click 'Create Stat
 
 Remember to keep the original Rope Component in the scene if you want to make further changes to the rope after creating the static mesh!
 
-# Simulating Physics
-By ticking 'Simulate Physics' on the rope component, as with other physicalized actors, we can make the rope update in real-time and interact with the world.
+# LUTs
+Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack or any other project you may have. They are broken up into the following categories:
+
+* Black/White
+* Camera Emulation
+* Color Blindness
+* Effects
+* Film Stock
+* Isolation
+* Kelvin
+* Looks
+* Tints
+
+
 
 This effect can be tweaked under the "Rope Physics" section:
 
