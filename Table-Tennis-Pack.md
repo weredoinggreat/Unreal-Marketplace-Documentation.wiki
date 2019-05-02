@@ -19,6 +19,13 @@ Within the project are two distinct separate sections. One being for the table t
 
 For the sample scene it is originally derived from the Realistic Rendering sample file and expanded upon. All pivots line up to one exact origin and snap to build the room. They are not a modular wall building kit and should not be purchased with this intention!
 
+## Blueprint
+The pack only contains one generic Table Tennis blueprint that allows for the bottom to be traded out from modern to standard.
+
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_06.png)
+
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_03.png)
+
 # LUTs
 Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack or any other project you may have. They are broken up into the following categories:
 
@@ -35,17 +42,6 @@ Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack o
 ![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_04.png)
 
 Keep in mind that the constraints are fully locked by default, you'll need to change the Twist (horizontal sway) and Cone Swing 2 (vertical sway) in order to make the rope swing around. The Swing 1 Motion controls roll, and is typically not used for ropes.
-
-Damping of the constraints is extremely useful to tweak, as constraints in the engine can very easily start a chain reaction. A higher damping prevents this.
-
-## Detaching the Rope
-The Attach Start and Attach End boolean properties can be unticked in order to fully physicalize the rope, instead of the end points being statically attached to thin air.
-
-## Attaching to other Actors
-The start and end points of the rope can also be attached to other actors, moving about with other physicalized actors. Please note that this functionality is experimental, and currently prone to errors.
-
-# Cutting the Rope
-The Rope Component has a 'Cut' function exposed in both C++ and Blueprint. This can be called together with the 'Hit Item' from dynamic collision results (for example from an On Component Hit node), in order to cut the rope at that point. The rope can be cut into a very large amount of pieces, however it might make sense to restrict this from the code side to limit the number of drawn rope pieces.
 
 # Known Issues
 
