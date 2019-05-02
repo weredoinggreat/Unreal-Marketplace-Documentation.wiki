@@ -27,6 +27,8 @@ The pack only contains one generic Table Tennis Blueprint that allows for the bo
 # Materials
 The pack contains several materials that are derived from custom created ones and then also several from the Unreal automotive pack. The material that all the table tennis files derive from is the "M_GamingDefault" material that is located under the **Master** folder of the **Materials** section.
 
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_05.png)
+
 # LUTs
 Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack or any other project you may have. They are broken up into the following categories:
 
