@@ -12,18 +12,12 @@ The pack contains two maps: a Demo Scene laid out with lighting and baking along
 
 Ropes can also be created by simply attaching a Rope Component to any Actor.
 
-## Properties
-The generated mesh of the rope can be tweaked in the Rope properties panel:
+## Meshes
+Within the project are two distinct separate sections. One being for the table tennis meshes and the other being for the demo scene:
 
 ![](https://github.com/weredoinggreat/rope-component-documentation/raw/master/rope-properties.PNG)
 
 Typically, the number of sides on the rope can be kept low, while the segment count can be tweaked to smooth the rope out and make it curve more along the spline.
-
-### Creating a Static Mesh from a Rope
-
-Once the rope component is selected in the actor tree, we can click 'Create StaticMesh' in order to export a .uasset that can be placed in the level just like any object. This might come in handy for more advanced rope creation, ridding the (fairly minimal) performance overhead of regenerating the rope at level load time. 
-
-Remember to keep the original Rope Component in the scene if you want to make further changes to the rope after creating the static mesh!
 
 # LUTs
 Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack or any other project you may have. They are broken up into the following categories:
@@ -38,11 +32,7 @@ Within the pack are 90 LUTs to add to your scenes within the Table Tennis Pack o
 * Looks
 * Tints
 
-
-
-This effect can be tweaked under the "Rope Physics" section:
-
-![](https://github.com/weredoinggreat/rope-component-documentation/raw/master/rope-physics.PNG)
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_05.png)
 
 Keep in mind that the constraints are fully locked by default, you'll need to change the Twist (horizontal sway) and Cone Swing 2 (vertical sway) in order to make the rope swing around. The Swing 1 Motion controls roll, and is typically not used for ropes.
 
