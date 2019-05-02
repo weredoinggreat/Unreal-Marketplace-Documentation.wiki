@@ -3,7 +3,12 @@ After installing and adding the asset pack to your project you can now see a roo
 
 ![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_01.png)
 
+# Maps Included
 The pack contains two maps: a Demo Scene laid out with lighting and baking along with an Overview Map that has all individual meshes laid out on a flat plane.
+
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis1920_01.png)
+
+![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis1920_03.png)
 
 Ropes can also be created by simply attaching a Rope Component to any Actor.
 
