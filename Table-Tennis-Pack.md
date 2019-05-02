@@ -1,5 +1,5 @@
-# Marketplace Packs
-After installing and activating the plug-in for your project, you can now create Rope Actors and Components. To create a rope actor, search for "Rope Actor" in the Modes -> Place panel:
+# Table Tennis Pack
+After installing and adding the asset pack to your project you can now see a root folder named "StudioLab_TableTennis" which will contain all of the scene. Additionally you will find a "Splash" folder that contains the loading screen:
 
 ![](https://github.com/weredoinggreat/rope-component-documentation/raw/master/rope_actor.PNG)
 
