@@ -1,4 +1,4 @@
-Welcome to the documentation space for StudioLab Unreal Marketplace
+Welcome to the documentation space for the StudioLab Unreal Marketplace
 
 The landing page for our store can be found at the [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/).
 
