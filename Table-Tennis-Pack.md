@@ -3,7 +3,7 @@ After installing and adding the asset pack to your project you can now see a roo
 
 ![](https://github.com/weredoinggreat/rope-component-documentation/raw/master/rope_actor.PNG)
 
-Drag this into the scene in order to create a simple two-point rope that can be extended just like the standard [Spline Component](https://docs.unrealengine.com/en-us/Engine/BlueprintSplines/HowTo/EditSplineComponentInEditor).
+The pack contains two maps: a Demo Scene laid out with lighting and baking along with an Overview Map that has all individual meshes laid out on a flat plane.
 
 Ropes can also be created by simply attaching a Rope Component to any Actor.
 
