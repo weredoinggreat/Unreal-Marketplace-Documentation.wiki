@@ -28,6 +28,7 @@ The landing page for our store can be found at the [Unreal Engine Marketplace](h
 * [Gaming Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Grand Chair Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Grand Couches Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [Historical Fantasy Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Hospital Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Hummer Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [IES Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
