@@ -18,6 +18,8 @@ The landing page for our store can be found at the [Unreal Engine Marketplace](h
 * [Darts Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Emergency Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [ExtremeSports Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [F16 Falcon Jet Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [F35 Lightning Jet Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Fitness Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Flight Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Flying Scotsman Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
