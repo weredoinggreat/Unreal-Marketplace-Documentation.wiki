@@ -39,6 +39,7 @@ The landing page for our store can be found at the [Unreal Engine Marketplace](h
 * [LUT Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Mallard Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Military Vehicle Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [Mini Bball Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Mig29 Mikoyan Jet Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Modern Furniture Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Motorcycle Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
