@@ -3,9 +3,9 @@ Welcome to the documentation space for the StudioLab Unreal Marketplace
 The landing page for our store can be found at the [Unreal Engine Marketplace](https://www.unrealengine.com/marketplace/).
 
 # Marketplace Packs
-* [A10 Warthog Jet Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/a10-Warthog-Jet-Pack)
-* [Asian Buildings Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
-* [Abrams Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [A10 Warthog Jet Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/A10-Warthog-Jet-Pack)
+* [Asian Buildings Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/Asian-Buildings-Pack)
+* [Abrams Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/Abrams-Pack)
 * [Blackhawk Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Bed Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [C130 Hercules Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
