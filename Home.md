@@ -38,10 +38,11 @@ The landing page for our store can be found at the [Unreal Engine Marketplace](h
 * [Solar System Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Space Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Space Station Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
-* [ Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
-
-* [School Props Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [Statue of Liberty Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 * [Table Tennis Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/Table-Tennis-Pack)
+* [Tennis Court Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [Trees Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
+* [WW2 Pack](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/wiki/School-Props-Pack)
 
 # Known Issues
 
