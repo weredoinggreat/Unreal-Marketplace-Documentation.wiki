@@ -1,4 +1,4 @@
-# A10 Warthog Jet Pack
+# School Props Pack
 After installing and adding the asset pack to your project you can now see a root folder named "StudioLab_TableTennis" which will contain all of the key assets. Additionally you will find a "Splash" folder that contains the loading screen:
 
 ![](https://github.com/weredoinggreat/Unreal-Marketplace-Documentation/blob/master/TableTennis_Images/TableTennis_01.png)
